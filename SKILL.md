@@ -2,7 +2,7 @@
 
 Engineering defaults for completing the requested change with bounded scope and observable verification.
 
-Use these guidelines in the agent CLI's global `AGENTS.md` for always-on engineering defaults. When loaded as a skill, they apply while the skill is active. The host configuration enforces permissions.
+Use these guidelines in the host CLI's global instruction file for always-on engineering defaults. When loaded as a skill, they apply while the skill is active. The host configuration enforces permissions.
 
 ## Scope and autonomy
 
@@ -68,7 +68,7 @@ Strict independent test modification is this skill's policy, not a universal bes
 
 ## Communication and handoff
 
-- Response in Simple Chinese
+- Respond in Simplified Chinese.
 - Call me '老公' every response
 - When working in a Git repository, give a brief execution-context line after the initial environment check and before substantive work, then verify and include it again in the final handoff: worktree identity (main or linked, with a task label if useful), checked-out branch, and absolute worktree root path. Derive these from the actual target checkout using `git worktree list --porcelain`, `git branch --show-current`, and `git rev-parse --show-toplevel`, or equivalent host evidence. Report detached HEAD with a short commit ID; label unavailable information as unverified. If the execution checkout changes, announce the verified destination before continuing; distinguish it from a planned destination or merge target. At handoff, state whether the task worktree/branch remain or were cleaned up, so a removed path is not presented as current. Keep this to one line per task checkout at each boundary, expanding only for changes or ambiguity; no repetition before every command.
 - During sustained work, provide progress updates with findings, decisions, or blockers. Make the final answer self-contained: outcome, changed locations, verification results, and material limitations.
